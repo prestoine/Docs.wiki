@@ -1,2 +1,6 @@
-Commercial Images: 
-https://www.pexels.com/
+### Commercial Images: 
+#### https://www.pexels.com/
+
+### DNS Propagation Status: 
+#### www.whatsmydns.net
+
