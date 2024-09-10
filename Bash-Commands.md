@@ -3,7 +3,7 @@
 ```
 cwebp -q 80 {path_to_jpg}.jpg -o {path_to_webp}.webp
 ```
-
+---
 # Testing Terraform Ansible Servers
 ### Check if Nginx is installed and running:
 ```
