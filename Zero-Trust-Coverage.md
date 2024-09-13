@@ -1,8 +1,8 @@
 | Category                    | Experience                                                                   | Areas for Improvement                        |
 |-----------------------------|------------------------------------------------------------------------------|----------------------------------------------|
 | Network Security            | IP whitelisting, TLS, VPC, ACLs, firewalls, intrusion detection              | Enhanced east-west traffic monitoring        |
-| Identity & Access Management| RBAC, continuous auth, MFA for critical systems, partial JIT                 | Expand MFA, enhance JIT       |
-| Container Security          | DOKS, Helm, namespaces, secure registry, partial vulnerability scanning, implement SSO      | Comprehensive image vulnerability scanning   |
+| Identity & Access Management| RBAC, continuous auth, MFA for critical systems, partial JIT, SSO                 | Expand MFA, enhance JIT       |
+| Container Security          | DOKS, Helm, namespaces, secure registry, partial vulnerability scanning      | Comprehensive image vulnerability scanning   |
 | Monitoring & Observability  | Prometheus, Grafana, real-time alerts, basic ML anomaly detection            | Advanced ML-based anomaly detection          |
 | Application Security        | Strict typing, OWASP ZAP, Burp Suite, integration tests, code security checks| -                                             |
 | Secrets Management          | Centralized, encrypted, auto-rotated, audited                                | -                                             |
