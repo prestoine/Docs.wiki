@@ -46,4 +46,38 @@ Cultural Consideration:
 - Significant shift for employees
 - Address through communication, training, feedback sessions, and recognition
 
-NOTE: This is a rushed summary. Check original docs for complete details and code examples.
+c. Attribute-Based Access Control (ABAC)
+- Use AWS IAM tag-based policies
+- Define attributes: user, resource, environmental
+- Custom tag management system
+- Create IAM policies using tags
+- Dynamic access control changes
+- Continuous monitoring of tag changes and access patterns
+- Use AWS Organizations for multi-account management
+- Custom tag governance service
+- Integration with threat intelligence platform
+
+### 2. Authentication and Authorization
+
+a. Single Sign-On (SSO)
+- Implement AWS SSO with Active Directory integration
+- SAML 2.0 for federated authentication
+- MFA enforcement (hardware tokens, software tokens, push notifications)
+- Strict session management
+- Comprehensive logging and monitoring
+- Custom SAML assertions for granular access control
+- Custom SSO dashboard
+- AWS Lambda for pre-token generation checks
+
+Business Impact:
+- Granular control over encryption and access
+- Reduces insider threats and accidental data exposure
+- Flexible and adaptable access control
+- Improved user experience and security
+- Centralized authentication and management
+
+Cultural Consideration:
+- Significant shift for employees
+- Address through communication, training, feedback sessions, and recognition
+- Phased rollout of new systems
+- Clear explanation of benefits to employees
