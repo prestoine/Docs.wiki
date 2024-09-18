@@ -1,6 +1,4 @@
-# Part 1: Introduction and Identity and Access Management
-
-## Introduction
+## Explanation 
 
 Zero trust is a security concept centered on the belief that organizations should not automatically trust anything inside or outside its perimeters and instead must verify anything and everything trying to connect to its systems before granting access. This represents a paradigm shift from traditional security models that operated on the assumption that everything inside an organization's network should be trusted.
 
