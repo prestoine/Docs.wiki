@@ -1,4 +1,4 @@
-# Zero Trust Implementation Guide - Part 1: Introduction and Identity and Access Management
+# Part 1: Introduction and Identity and Access Management
 
 ## Introduction
 
