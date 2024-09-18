@@ -24,9 +24,9 @@ a. Customer-Managed Keys (CMKs)
 - Custom key management service on top of AWS KMS
 
 Business Impact:
-- Meets GDPR, PCI-DSS requirements
-- Enables customer-specific encryption
-- Competitive advantage in financial sector
+- Granular control over encryption processes
+- Enables data-specific encryption
+- Competitive advantage in security-conscious sectors
 
 b. Role-Based Access Control (RBAC)
 - IAM roles aligned with job functions
@@ -40,9 +40,10 @@ b. Role-Based Access Control (RBAC)
 
 Business Impact:
 - Reduces insider threats and accidental data exposure
-- Simplifies compliance
 - Initial slowdown in processes (mitigated by training and streamlined elevation requests)
 
 Cultural Consideration:
 - Significant shift for employees
 - Address through communication, training, feedback sessions, and recognition
+
+NOTE: This is a rushed summary. Check original docs for complete details and code examples.
