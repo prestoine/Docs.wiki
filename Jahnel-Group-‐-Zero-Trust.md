@@ -2,6 +2,7 @@ ZeroTrust Implementation at InsureCo
 
 1. Identity and Access Management
 
+
 a. Customer-Managed Keys (CMKs):
 Technical Implementation:
 use AWS KMS to make and manage our encryption keys. These CMKs encrypt all sensitive data, like customer info and policy details.
