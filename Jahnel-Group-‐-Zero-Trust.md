@@ -4,6 +4,7 @@ ZeroTrust Implementation at InsureCo
 
 
 a. Customer-Managed Keys (CMKs):
+
 Technical Implementation:
 use AWS KMS to make and manage our encryption keys. These CMKs encrypt all sensitive data, like customer info and policy details.
 
@@ -26,6 +27,7 @@ Cultural Consideration:
 had to train staff on new key management processes, some initial slowdowns but worth it for security
 
 b. Role-Based Access Control (RBAC):
+
 Technical Implementation:
 define IAM roles matching job functions, each role has specific permissions
 
@@ -46,6 +48,7 @@ Cultural Consideration:
 employees had to get used to having fewer permissions, made a system for requesting temp permissions when needed
 
 c. Attribute-Based Access Control (ABAC):
+
 Technical Implementation:
 granular and dynamic permissions. We use AWS IAM tag-based policies to implement ABAC.
 
@@ -69,6 +72,7 @@ employees need to understand how diff factors affect their access, made a self-s
 2. Authentication and Authorization
 
 a. Single Sign-On (SSO):
+
 Technical Implementation:
 use AWS SSO, connect to our Active Directory
 
@@ -91,6 +95,7 @@ Cultural Consideration:
 big change in how people access apps, did training and gradual rollout
 
 b. Adaptive Multi-Factor Authentication (MFA):
+
 Technical Implementation:
 use diff MFA methods based on risk level
 
@@ -110,6 +115,7 @@ Cultural Consideration:
 had to explain why sometimes people need extra steps to log in, made it as easy as possible
 
 c. Just-In-Time (JIT) Access:
+
 Technical Implementation:
 give elevated permissions only when needed, for a limited time
 
@@ -132,6 +138,7 @@ admins had to learn to plan their work around requesting access, took some getti
 3. Network Security
 
 a. Microsegmentation:
+
 Technical Implementation:
 use AWS VPCs and Security Groups to isolate diff parts of the network
 
@@ -151,6 +158,7 @@ Cultural Consideration:
 devs had to learn new ways of setting up and connecting services
 
 b. Software-Defined Perimeter (SDP):
+
 Technical Implementation:
 use Zscaler Private Access to control access to internal apps
 
@@ -171,6 +179,7 @@ employees had to learn new way of accessing internal tools, some initial frustra
 4. Data Protection
 
 a. Encryption:
+
 Technical Implementation:
 encrypt all data at rest and in transit
 
@@ -190,6 +199,7 @@ Cultural Consideration:
 minimal impact on users, mostly handled behind the scenes
 
 b. Data Loss Prevention (DLP):
+
 Technical Implementation:
 use AWS Macie to find and protect sensitive data
 
@@ -211,6 +221,7 @@ had to train employees on new data handling procedures
 5. Continuous Monitoring and Analytics
 
 a. Security Information and Event Management (SIEM):
+
 Technical Implementation:
 use AWS Security Hub as central place for security info
 
@@ -230,6 +241,7 @@ Cultural Consideration:
 security team had to learn new tools and processes
 
 b. User and Entity Behavior Analytics (UEBA):
+
 Technical Implementation:
 use Amazon GuardDuty for anomaly detection
 
@@ -251,6 +263,7 @@ had to address privacy concerns about behavior monitoring
 6. DevSecOps and Continuous Compliance
 
 a. Infrastructure as Code (IaC):
+
 Technical Implementation:
 use AWS CloudFormation for all infrastructure
 
@@ -270,6 +283,7 @@ Cultural Consideration:
 devs and ops had to learn to work together in new ways
 
 b. Continuous Integration/Continuous Deployment (CI/CD):
+
 Technical Implementation:
 use AWS CodePipeline for CI/CD
 
@@ -289,6 +303,7 @@ Cultural Consideration:
 devs had to get used to security being part of their workflow
 
 c. Container Security:
+
 Technical Implementation:
 use Amazon ECR for container registry, implement image scanning
 
@@ -310,6 +325,7 @@ had to train devs on secure container practices
 7. Endpoint and Device Security
 
 a. Mobile Device Management (MDM):
+
 Technical Implementation:
 use VMware Workspace ONE for MDM
 
@@ -329,6 +345,7 @@ Cultural Consideration:
 some employees uncomfortable with corporate control of personal devices
 
 b. Endpoint Detection and Response (EDR):
+
 Technical Implementation:
 use CrowdStrike Falcon for EDR
 
@@ -350,6 +367,7 @@ had to address concerns about performance impact of EDR software
 8. Third-Party Risk Management
 
 a. Vendor Assessment:
+
 Technical Implementation:
 use custom questionnaires and automated scanning
 
@@ -369,6 +387,7 @@ Cultural Consideration:
 procurement team had to adapt to new, more rigorous vendor selection process
 
 b. API Security:
+
 Technical Implementation:
 use Amazon API Gateway for all external APIs
 
@@ -387,4 +406,4 @@ enables secure integration with partners and customers
 Cultural Consideration:
 devs had to learn new ways of designing and implementing APIs
 
-Remember: this is a journey, not a destination. Keep learning, adapting, and improving our security posture!
+this is a journey, not a destination. Living Breathing Systems.
