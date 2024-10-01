@@ -4,3 +4,5 @@
 ### DNS Propagation Status: 
 #### www.whatsmydns.net
 
+### Logo Generator:
+#### https://www.canva.com/logos/
