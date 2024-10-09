@@ -14,3 +14,4 @@
 - [crownconstruction.desouzafernandez.com](https://crownconstruction.desouzafernandez.com)
 - [edthompson.desouzafernandez.com](https://edthompson.desouzafernandez.com)
 - [pooleconstruction.desouzafernandez.com](https://pooleconstruction.desouzafernandez.com)
+- [jassoremodel.desouzafernandez.com](https://jassoremodel.desouzafernandez.com)
