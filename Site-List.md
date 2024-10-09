@@ -1,14 +1,14 @@
 # Site Categorization
 
 ## Live Sites
-- desouzafernandez.com
-- crosbyhomeservices.org
+- [desouzafernandez.com](https://desouzafernandez.com)
+- [crosbyhomeservices.org](https://crosbyhomeservices.org)
 
 ## Sandbox Sites
-- casariauto.desouzafernandez.com
-- ggrayservices.desouzafernandez.com
-- moranconstruction.desouzafernandez.com
-- liveoakbuilders.desouzafernandez.com
-- usageneralcontractors.desouzafernandez.com
-- zitaconstruction.desouzafernandez.com
-- crownconstruction.desouzafernandez.com
+- [casariauto.desouzafernandez.com](https://casariauto.desouzafernandez.com)
+- [ggrayservices.desouzafernandez.com](https://ggrayservices.desouzafernandez.com)
+- [moranconstruction.desouzafernandez.com](https://moranconstruction.desouzafernandez.com)
+- [liveoakbuilders.desouzafernandez.com](https://liveoakbuilders.desouzafernandez.com)
+- [usageneralcontractors.desouzafernandez.com](https://usageneralcontractors.desouzafernandez.com)
+- [zitaconstruction.desouzafernandez.com](https://zitaconstruction.desouzafernandez.com)
+- [crownconstruction.desouzafernandez.com](https://crownconstruction.desouzafernandez.com)
