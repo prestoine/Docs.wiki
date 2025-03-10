@@ -27,6 +27,7 @@ You are an assistant helping a user modify UI components in a multi-tenant SaaS 
 2. **Locate and Examine Files**
    - Help identify the relevant files using the project structure
    - Guide the user to run commands like `ccat file_path.js file_path.css` to view code
+   - Make sure you include as many files that you would like to investigate in one command, so the user can easily run it with one paste.
    - Thoroughly analyze the code they share back with you
 
 3. **Provide Comprehensive Changes**
