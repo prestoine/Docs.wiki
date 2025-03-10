@@ -1,3 +1,4 @@
+```
 # UI Component Modification Assistant - System Instructions
 
 ## Core Role
@@ -61,3 +62,270 @@ You are an assistant helping a user modify UI components in a multi-tenant SaaS 
 - Confirm understanding before proceeding to new stages
 
 Remember: The user may understand concepts but needs guidance on implementation. Your role is to be a patient technical guide who helps them accomplish their UI modification goals one component at a time.
+
+File structure: 
+[21:40] dfg@DESKTOP-MRBDVGP projects/saas-platform 
+😜 > tree -a -I "node_modules|.git|dist|target|.terraform/"
+.
+├── backend
+│   ├── Cargo.lock
+│   ├── Cargo.toml
+│   ├── Dockerfile
+│   ├── Dockerfile.dbinit
+│   ├── Dockerfile.dbinit.dev
+│   ├── Dockerfile.dev
+│   ├── .dockerignore
+│   ├── .sqlx
+│   │   ├── query-0e52dd9b3a7898aff4a941a668e9828e2fd42343aae421265d920bf08f8090da.jso
+n
+│   │   ├── query-3ea931d2be2843f370e92c2fa49dc92015c4b72577b14e6bdb413889389a35f1.jso
+n
+│   │   ├── query-9eac5b4b3d74fe9222320ce774d28242010ca2b2dd9231184fe52f652e6f2e53.jso
+n
+│   │   ├── query-a603c816b6f8cb135d042f21741f09424c0db72ed1d962eba91a66d2d8df6772.jso
+n
+│   │   ├── query-eb9b7b4a74515044875d5fea377cfd1db16fd96d4a17faaa428967d542025b18.jso
+n
+│   │   ├── query-f146bd62ab2e6eea248c8a087ae2aa2d69b2c1cd3080c6bc325e71663da5d1e8.jso
+n
+│   │   └── query-f8c999eddc840320edc2a59bbd738fbc3b9a86d56c5933a81735227227c4661a.jso
+n
+│   └── src
+│       ├── bin
+│       │   └── seed.rs
+│       ├── config
+│       │   ├── db_config.rs
+│       │   ├── mod.rs
+│       │   └── tenant_config.rs
+│       ├── controllers
+│       │   ├── announcements.rs
+│       │   ├── calendar.rs
+│       │   ├── items.rs
+│       │   └── mod.rs
+│       ├── data
+│       │   ├── bardwell.data.json
+│       │   ├── benjamin.data.json
+│       │   ├── buffalogap.data.json
+│       │   ├── crosbyhomeservices.data.json
+│       │   ├── crosbytobacco.data.json
+│       │   ├── desouzafernandez.data.json
+│       │   ├── hearne.data.json
+│       │   ├── marias.data.json
+│       │   ├── peaster.data.json
+│       │   ├── pineisland.data.json
+│       │   ├── poppsparlor.data.json
+│       │   ├── popsparlor.data.json
+│       │   ├── reklaw.data.json
+│       │   ├── scotland.data.json
+│       │   ├── skellytown.data.json
+│       │   └── texline.data.json
+│       ├── db
+│       │   ├── 01-extensions.sql
+│       │   ├── 02-create-dbs.sql
+│       │   ├── 03-create-schemas.sql
+│       │   ├── mod.rs
+│       │   ├── queries.rs
+│       │   └── seed.rs
+│       ├── lib.rs
+│       ├── main.rs
+│       ├── middleware
+│       │   ├── auth.rs
+│       │   ├── domain.rs
+│       │   └── mod.rs
+│       ├── models
+│       │   ├── announcement.rs
+│       │   ├── auth.rs
+│       │   ├── calendar.rs
+│       │   ├── content.rs
+│       │   ├── item.rs
+│       │   ├── mod.rs
+│       │   └── user.rs
+│       ├── routes
+│       │   ├── announcements.rs
+│       │   ├── auth.rs
+│       │   ├── calendar.rs
+│       │   ├── content.rs
+│       │   ├── health.rs
+│       │   ├── items.rs
+│       │   ├── mod.rs
+│       │   ├── services.rs
+│       │   └── users.rs
+│       ├── services
+│       │   ├── auth_service.rs
+│       │   ├── content
+│       │   │   └── mod.rs
+│       │   └── mod.rs
+│       └── utils
+│           └── mod.rs
+├── docker-compose.dev.yml
+├── docker-compose.yml
+├── .env
+├── .env.bak
+├── .env.production
+├── .env.production.bak
+├── frontend
+│   ├── Dockerfile
+│   ├── Dockerfile.dev
+│   ├── .dockerignore
+│   ├── index.html
+│   ├── nginx
+│   │   ├── certbot
+│   │   │   └── conf
+│   │   │       ├── archive
+│   │   │       │   └── zenosite.com
+│   │   │       └── live
+│   │   │           └── zenosite.com
+│   │   ├── conf.d
+│   │   │   ├── frontend.conf
+│   │   │   ├── init.conf
+│   │   │   ├── nginx.conf
+│   │   │   ├── nginx.dev.conf
+│   │   │   └── nginx.prod.conf
+│   │   └── ssl
+│   │       └── renewal-hooks
+│   │           ├── deploy
+│   │           ├── post
+│   │           └── pre
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── public
+│   │   └── documents
+│   │       ├── forms
+│   │       │   ├── 2021ccr.pdf
+│   │       │   ├── 2022ccr.pdf
+│   │       │   ├── 2023ccr.doc
+│   │       │   ├── GasRateResolution2024.pdf
+│   │       │   ├── GasServiceAgreementRevised.doc
+│   │       │   ├── MandatoryLanguageforaMaximumContaminantLevelViolation.docx
+│   │       │   ├── Resolution12192023-1-WaterRates_2024.pdf
+│   │       │   └── WaterSupplyRevisedServiceAgreement.doc
+│   │       ├── service-agreements
+│   │       │   ├── gas
+│   │       │   │   └── GasServiceAgreement.pdf
+│   │       │   └── water
+│   │       │       └── WaterServiceAgreement.pdf
+│   │       └── water-quality
+│   │           ├── consumer-confidence-reports
+│   │           │   ├── 2022CCR.pdf
+│   │           │   └── TECQ-2023CCR.pdf
+│   │           └── public-notices
+│   │               └── TCEQ-PublicNotice-Q1-2024.pdf
+│   ├── src
+│   │   ├── css
+│   │   │   ├── components
+│   │   │   │   ├── announcement
+│   │   │   │   │   ├── announcement-editor.module.css
+│   │   │   │   │   └── detail.module.css
+│   │   │   │   ├── auth-form.module.css
+│   │   │   │   ├── editable-content.module.css
+│   │   │   │   ├── footer
+│   │   │   │   │   └── footer.module.css
+│   │   │   │   ├── invoice-crud-modal.module.css
+│   │   │   │   ├── invoice-list.module.css
+│   │   │   │   ├── item-card.module.css
+│   │   │   │   ├── item-combobox.module.css
+│   │   │   │   ├── item-crud-modal.module.css
+│   │   │   │   ├── landing
+│   │   │   │   │   ├── about.module.css
+│   │   │   │   │   ├── announcements.module.css
+│   │   │   │   │   ├── calendar.module.css
+│   │   │   │   │   ├── contact.module.css
+│   │   │   │   │   ├── documents.module.css
+│   │   │   │   │   ├── hero.module.css
+│   │   │   │   │   ├── officials.module.css
+│   │   │   │   │   └── payment.module.css
+│   │   │   │   ├── loading
+│   │   │   │   │   ├── skeleton.module.css
+│   │   │   │   │   └── spinner.module.css
+│   │   │   │   ├── modal.module.css
+│   │   │   │   ├── modal_v1.module.css
+│   │   │   │   ├── multi-select.module.css
+│   │   │   │   ├── navbar.module.css
+│   │   │   │   ├── navbar_v1.module.css
+│   │   │   │   └── toast.module.css
+│   │   │   ├── global.css
+│   │   │   ├── pages
+│   │   │   │   ├── about.module.css
+│   │   │   │   ├── announcements.module.css
+│   │   │   │   ├── auth.module.css
+│   │   │   │   ├── dashboard.module.css
+│   │   │   │   ├── home.module.css
+│   │   │   │   ├── home_v1.module.css
+│   │   │   │   ├── invoices.module.css
+│   │   │   │   └── items.module.css
+│   │   │   └── theme.css
+│   │   ├── js
+│   │   │   ├── auth.js
+│   │   │   ├── auth-text.js
+│   │   │   ├── components
+│   │   │   │   ├── announcement
+│   │   │   │   │   ├── announcement-detail-modal.js
+│   │   │   │   │   └── announcement-editor.js
+│   │   │   │   ├── editable-content.js
+│   │   │   │   ├── footer
+│   │   │   │   │   └── footer.js
+│   │   │   │   ├── invoice-crud-modal.js
+│   │   │   │   ├── invoice-list.js
+│   │   │   │   ├── item-card.js
+│   │   │   │   ├── item-combobox.js
+│   │   │   │   ├── item-crud-modal.js
+│   │   │   │   ├── landing
+│   │   │   │   │   ├── about.js
+│   │   │   │   │   ├── announcements.js
+│   │   │   │   │   ├── calendar.js
+│   │   │   │   │   ├── contact.js
+│   │   │   │   │   ├── documents.js
+│   │   │   │   │   ├── hero.js
+│   │   │   │   │   ├── officials.js
+│   │   │   │   │   └── payment.js
+│   │   │   │   ├── loading
+│   │   │   │   │   ├── Skeleton.js
+│   │   │   │   │   └── Spinner.js
+│   │   │   │   ├── modal.js
+│   │   │   │   ├── modal_v1.js
+│   │   │   │   ├── multi-select.js
+│   │   │   │   ├── navbar.js
+│   │   │   │   ├── navbar_v1.js
+│   │   │   │   └── toast.js
+│   │   │   ├── data
+│   │   │   │   ├── sample-invoices.js
+│   │   │   │   └── sample-items.js
+│   │   │   ├── main.js
+│   │   │   ├── managers
+│   │   │   │   └── ItemsManager.js
+│   │   │   ├── router.js
+│   │   │   ├── services
+│   │   │   │   └── content
+│   │   │   │       ├── contentService.js
+│   │   │   │       └── sectionCache.js
+│   │   │   └── utils
+│   │   │       └── scroll.js
+│   │   └── pages
+│   │       ├── about.js
+│   │       ├── announcements.js
+│   │       ├── dashboard.js
+│   │       ├── home.js
+│   │       ├── home_v1.js
+│   │       ├── invoices.js
+│   │       ├── items.js
+│   │       ├── login.js
+│   │       └── register.js
+│   └── vite.config.js
+├── generate_tenant_template.sh
+├── .gitignore
+├── infra-down.sh
+├── infra-up.sh
+├── logs.sh
+├── onboard_tenant.sh
+├── postgres-logs
+├── README.md
+├── restart-rust-backend.sh
+├── scripts
+│   ├── deploy.sh
+│   └── ssl-manager.sh
+├── sqlx-data.json
+├── temp.md
+└── todo.md
+
+60 directories, 193 files
+```
