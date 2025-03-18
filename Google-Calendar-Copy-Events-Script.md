@@ -47,11 +47,13 @@ function duplicateEvents() {
   
   console.log(`Found ${events.length} events on ${sourceDate.toDateString()}`);
   
-  // Calculate days difference (for copying to multiple dates)
+  // Calculate days difference between source and target date
   const dayDiff = Math.round((targetDate - sourceDate) / (1000 * 60 * 60 * 24));
+  console.log(`Copying events with a ${dayDiff} day difference`);
   
   // Duplicate each event to the target date
   events.forEach(event => {
+    // Calculate new times based on the actual day difference
     const newStartTime = new Date(event.getStartTime().getTime() + (dayDiff * 24 * 60 * 60 * 1000));
     const newEndTime = new Date(event.getEndTime().getTime() + (dayDiff * 24 * 60 * 60 * 1000));
     
