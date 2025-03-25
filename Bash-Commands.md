@@ -22,3 +22,13 @@ BEGIN
     END LOOP;
 END $$;
 ```
+
+# Database Connection
+## Remote PostgreSQL via SSH Tunnel
+
+```bash
+# Get Docker container's internal IP
+docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name
+
+# Create SSH tunnel to Docker container's PostgreSQL
+ssh -i ~/.ssh/key_file -L local_port:container_ip:5432 user@remote_server
