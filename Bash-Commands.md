@@ -1,18 +1,21 @@
 # SaaS Platform Helpful Commands
 
 ## Images
+
 ### Convert JPG to WEBP
 ```
 cwebp -q 80 {path_to_jpg}.jpg -o {path_to_webp}.webp
 ```
 
 ## Run Script 
+
 ### Inside Docker Network 
 ```
 docker run -it --rm --network saas-generator-astro_saas-network -v $(pwd):/usr/src/app -w /usr/src/app node:latest node scripts/{file.ext}
 ``` 
 
 ## Database Operations
+
 ### Empty Database But Leave the Tables
 ```sql
 DO $$ 
@@ -26,6 +29,7 @@ END $$;
 ```
 
 ## Backup Management
+
 ### Copy Remote Backups to Local Machine
 ```bash
 # On the remote server, create a tar archive of the backups
@@ -39,9 +43,21 @@ cd /mnt/c/Users/prest/coding/projects/saas-platform/
 tar -xzf backups.tar.gz
 ```
 
-## Database Connection
-### Remote PostgreSQL via SSH Tunnel
+### Copy Local Backups to Remote Server
+```bash
+# On your local machine, create a tar archive of the backups
+tar -czf backups.tar.gz backups
 
+# Upload the tar file to the remote server
+scp backups.tar.gz root@45.79.143.119:~/saas_platform/
+
+# SSH into the remote server and extract the tar file
+ssh root@45.79.143.119 "cd ~/saas_platform && tar -xzf backups.tar.gz && rm backups.tar.gz"
+```
+
+## Database Connection
+
+### Remote PostgreSQL via SSH Tunnel
 ```bash
 # Get Docker container's internal IP
 docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name
