@@ -48,3 +48,6 @@ This workout plan is designed for those who have access to dumbbells and bars at
 - Listen to your body and take extra rest days if needed to prevent overtraining.
 
 Remember, consistency is key. Stick to your workout plan and combine it with your cardio sessions for best results.
+
+
+https://collect.wetransfer.com/board/s0986ypeqlebr3kd420210714000137?token=85b648ba-c395-460c-924e-c3f46845194f
